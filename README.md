@@ -14,3 +14,14 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+<p align="center">
+  <a href="https://leetcode.com/">
+    <img src="https://leetcode-stats-six.vercel.app/Abhi211?theme=dark" alt="Abhishekh's LeetCode Stats" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://leetcode.com/">
+    <img src="https://leetcode-stats-six.vercel.app/Abhi211/graph?theme=dark&width=800" alt="Abhishekh's LeetCode Submission Graph" />
+  </a>
+</p>
